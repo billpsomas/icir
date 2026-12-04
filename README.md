@@ -372,6 +372,19 @@ obtained this way. The code now follows the paper. With the current code and fea
 | BASIC  | 31.46 | 32.16 |
 | BASIC† | 34.08 | 34.99 |
 
+**LTLL is more sensitive to this choice.** On LTLL the text query is a single word ("Today" or "Archive"), and dividing
+$s^t$ by its own minimum lets it dominate the fusion. This repository has no LTLL runner yet. With the same BASIC code
+and QuickGELU features on the 488 LTLL images (paper protocol: each query image stays in the gallery, the mAP of each
+direction is averaged over its queries, then the two directions are averaged), we get:
+
+| Method | `--text_norm own` (default) | `--text_norm image` (previous) |
+|:-------|----------------------------:|-------------------------------:|
+| BASIC  | 35.56 | 41.94 |
+| BASIC† | 37.49 | 38.99 |
+
+The drop is larger without the projection: centering + normalization + Harris falls from 28.29 to 10.29. To compare
+with the paper's LTLL numbers, use `--text_norm image`.
+
 # Project Structure
 
 ```
