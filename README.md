@@ -12,6 +12,7 @@
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Paper-yellow)](https://huggingface.co/papers/2510.25387)
 [![arXiv](https://img.shields.io/badge/arXiv-2510.25387-b31b1b.svg)](https://arxiv.org/abs/2510.25387)
 [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-yellow.svg)](https://openreview.net/forum?id=7NEP4jGKwA)
+[![Papers with Code](https://img.shields.io/badge/Papers%20with%20Code-i--CIR%20Leaderboard-21cbce.svg)](https://paperswithcode.co/benchmark/i-cir)
 
 [![Dataset Version](https://img.shields.io/badge/Dataset-v1.0.0-blue.svg)](#)
 [![Dataset License](https://img.shields.io/badge/Dataset%20License-CC%20BY--NC--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
