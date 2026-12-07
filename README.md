@@ -99,6 +99,13 @@ Performance peaks at interior text–image fusion weights ($\lambda$) and shows 
 <img width="80%" alt="EP illustration" src=".github/compositional.png">
 </p>
 
+### Browse it online
+
+You can explore the data in your browser before downloading anything:
+
+- **[i-CIR dataset browser](https://vrg.fel.cvut.cz/icir/browser/)**: the full benchmark, all 202 instances with their image queries, text modifications, positives and curated hard negatives.
+- **[CIR datasets browser](https://vrg.fel.cvut.cz/icir/datasets/)**: compare i-CIR with 14 existing CIR benchmarks (CIRR, FashionIQ, CIRCO, GeneCIS, LTLL and others). For up to 200 sampled queries per dataset, it shows the full ground truth and what text-only, image-only and composed retrieval (BASIC) return. That way you can judge for yourself whether a query can be solved from the text alone, whether its positives are complete, and how hard its negatives really are.
+
 # Download the i-CIR dataset
 
 i-CIR is available in two equivalent formats:
