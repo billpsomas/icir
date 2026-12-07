@@ -1,8 +1,8 @@
 <div align="center">
 <h1>i-CIR: Instance-Level Composed Image Retrieval (NeurIPS 2025)</h1>
 
-**Bill Psomas<sup>1</sup>†, George Retsinas<sup>2</sup>†, Nikos Efthymiadis<sup>1</sup>, Panagiotis Filntisis<sup>2,4</sup>**  
-**Yannis Avrithis, Petros Maragos<sup>2,3,4</sup>, Ondrej Chum<sup>1</sup>, Giorgos Tolias<sup>1</sup>**
+**[Bill Psomas](https://billpsomas.github.io/)<sup>1</sup>†, [George Retsinas](https://georgeretsi.github.io/)<sup>2</sup>†, [Nikos Efthymiadis](https://cmp.felk.cvut.cz/~efthynik/)<sup>1</sup>, [Panagiotis Filntisis](https://filby89.github.io/)<sup>2,4</sup>**  
+**[Yannis Avrithis](https://avrithis.net/), [Petros Maragos](https://robotics.ntua.gr/members/maragos/)<sup>2,3,4</sup>, [Ondrej Chum](https://cmp.felk.cvut.cz/~chum/)<sup>1</sup>, [Giorgos Tolias](https://cmp.felk.cvut.cz/~toliageo/)<sup>1</sup>**
 
 <sup>1</sup>Visual Recognition Group, FEE, Czech Technical University in Prague <sup>2</sup>Robotics Institute, Athena Research Center  
 <sup>3</sup>National Technical University of Athens  <sup>4</sup>HERON - Hellenic Robotics Center of Excellence
